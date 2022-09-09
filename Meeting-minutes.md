@@ -2,12 +2,12 @@ This wiki is intended to store meeting notes/minutes.
 
 Minutes from the most recent meeting should appear at the top, and the oldest at the bottom.
 
-Attendees Key
-* CB - Christopher Brewster
-* XW - Xang Wu
-* HP - Hercules Panoutsopoulos
-* PS - Panagiotis Stamatelopoulos
-* LP - Louis Powell
+Attendees Key <br />
+CB - Christopher Brewster <br />
+XW - Xang Wu <br />
+HP - Hercules Panoutsopoulos <br />
+PS - Panagiotis Stamatelopoulos <br />
+LP - Louis Powell <br />
 
 ***
 
