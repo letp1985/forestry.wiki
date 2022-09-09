@@ -3,18 +3,18 @@ This wiki is intended to store meeting notes/minutes.
 Minutes from the most recent meeting should appear at the top, and the oldest at the bottom.
 
 Attendees Key
-CB - Christopher Brewster
-XW - Xang Wu
-HP - Hercules Panoutsopoulos
-PS - Panagiotis Stamatelopoulos
-LP - Louis Powell
+* CB - Christopher Brewster
+* XW - Xang Wu
+* HP - Hercules Panoutsopoulos
+* PS - Panagiotis Stamatelopoulos
+* LP - Louis Powell
 
 ***
 
-Meeting name - EU Farmbook MU/AUA
-Date/Time - Friday September 9th - 10am CET
-Attendees -  CB, XW, HP, PS, LP
-Minutes taker - LP
+* Meeting name - EU Farmbook MU/AUA
+* Date/Time - Friday September 9th - 10am CET
+* Attendees -  CB, XW, HP, PS, LP
+* Minutes taker - LP
 
 ***
 
