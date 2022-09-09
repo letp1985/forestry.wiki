@@ -9,12 +9,14 @@ HP - Hercules Panoutsopoulos
 PS - Panagiotis Stamatelopoulos
 LP - Louis Powell
 
-_________________________________
+***
 
-* * * * Meeting name - EU Fambook MU/AUA
-* * * * Date/Time - Friday September 9th - 10am CET
-* * * * Attendees -  CB, XW, HP, PS, LP
-* * * * Minutes taker - LP
+Meeting name - EU Farmbook MU/AUA
+Date/Time - Friday September 9th - 10am CET
+Attendees -  CB, XW, HP, PS, LP
+Minutes taker - LP
+
+***
 
 * Agreed weekly meetings to take place from Monday September 19th 2022
 * Meetings will combine WP1 and WP2
