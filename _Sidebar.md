@@ -1,6 +1,6 @@
 **Forestry Wiki**
 
-* [Home](https://github.com/letp1985/forestry/wiki/Meeting-minutes)
+* [Home](https://github.com/letp1985/forestry/wiki/Home)
 
 **Key Resources**
 
