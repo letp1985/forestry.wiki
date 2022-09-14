@@ -1,3 +1,3 @@
 **Wiki**
 
-* [Project Overview](http://github.com/letp1985/forestry/meeting minutes)
+* [Project Overview](https://github.com/letp1985/forestry/wiki/Meeting-minutes)
